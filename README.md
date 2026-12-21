@@ -91,3 +91,36 @@ python test_analysis.py
 The dataset is small and synthetic.
 Correlation does not establish causation.
 The analysis is intended for educational purposes.
+## Hands-On Code Walkthrough
+
+A separate `walkthrough/` folder is included to reproduce the practical examples from the Week 2 study material.
+
+It contains:
+- `lesson.py` – NumPy basics, array operations, and weight updates.
+- `statistics_workshop.py` – Statistical calculations and outlier analysis.
+- `learn_one_weight.py` – Gradient descent implementation.
+- `guided_practice.py` – Eight guided mathematical and statistical exercises.
+- `walkthrough_notes.md` – Observations and explanations of the exercises.
+
+### Run the Walkthrough
+
+Navigate to the walkthrough folder:
+
+
+cd walkthrough
+
+Run the Python programs:
+
+
+python lesson.py
+python statistics_workshop.py
+python learn_one_weight.py
+python guided_practice.py
+
+
+### Dependencies
+
+pip install numpy
+
+
+All examples use the supplied study-material inputs and demonstrate practical applications of mathematics and statistics in machine learning.
